@@ -75,6 +75,102 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 
 ---
 
+## UX / Design Leads
+
+### Role Summary
+UX / Design Leads represent users in project decisions and ensure the product is usable, accessible, and consistent with customer needs.
+
+### Responsibilities
+- Conduct or synthesize user research and usability testing
+- Define interaction flows, prototypes, and accessibility requirements
+- Partner with Product Managers to translate customer needs into design requirements
+- Validate implementation feasibility with Developers
+- Collaborate with QA/Testing on usability and accessibility acceptance criteria
+
+### Goals
+- Improve user outcomes and product usability
+- Establish consistent, accessible experiences
+- Reduce rework caused by late discovery of usability issues
+
+### Typical Communication
+- Discovery sessions and design reviews with Product Managers and stakeholders
+- Design specifications and prototype feedback with Developers
+- Usability findings and acceptance checks with QA/Testing
+
+---
+
+## Release Managers
+
+### Role Summary
+Release Managers coordinate release readiness and ensure deployments have a clear plan, accountable owner, and rollback strategy.
+
+### Responsibilities
+- Schedule and coordinate release activities
+- Confirm that release notes, smoke tests, rollback plans, and approvals are ready
+- Coordinate deployment tasks with Developers and QA/Testing
+- Align release milestones and dependencies with Project Managers
+- Prepare Support and stakeholders for launch communications and known issues
+
+### Goals
+- Deliver reliable releases with minimal operational disruption
+- Make release readiness and ownership visible
+- Ensure deployment and rollback procedures are understood
+
+### Typical Communication
+- Release planning and go/no-go reviews with Project Managers and Developers
+- Pre-release verification with QA/Testing
+- Launch notices and operational handoffs with Support and stakeholders
+
+---
+
+## Security Leads
+
+### Role Summary
+Security Leads provide security guidance across planning, implementation, release, and incident response.
+
+### Responsibilities
+- Define security requirements and review project security risks
+- Recommend threat modeling, secure design, and security test coverage
+- Help Developers address vulnerabilities and validate mitigations
+- Support QA/Testing with security-focused test and scanning requirements
+- Coordinate security escalations and incident follow-up with Project Managers
+
+### Goals
+- Reduce security risk and prevent avoidable vulnerabilities
+- Maintain observable, auditable security decisions
+- Improve response time for security incidents and findings
+
+### Typical Communication
+- Security design reviews and risk discussions with Developers and Product Managers
+- Vulnerability triage and remediation planning with QA/Testing
+- Escalation updates and incident coordination with Project Managers and stakeholders
+
+---
+
+## Support / Customer Success Representatives
+
+### Role Summary
+Support / Customer Success Representatives bring operational and customer feedback into delivery decisions and prepare users for successful adoption.
+
+### Responsibilities
+- Surface recurring customer issues and support trends
+- Provide customer context for backlog prioritization
+- Validate documentation, support readiness, and known-issue communication
+- Partner with Release Managers on launch readiness and stakeholder updates
+- Collaborate with Developers and QA/Testing on reproducible issues and acceptance validation
+
+### Goals
+- Improve customer experience and adoption
+- Reduce avoidable support volume
+- Ensure releases are understandable and usable by customers
+
+### Typical Communication
+- Customer feedback and prioritization sessions with Product Managers
+- Issue reproduction and release validation with Developers and QA/Testing
+- Launch readiness and support handoffs with Release Managers and stakeholders
+
+---
+
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
